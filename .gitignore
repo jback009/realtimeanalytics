@@ -1,0 +1,45 @@
+# Build outputs
+**/build/
+**/target/
+**/.gradle/
+**/bin/
+**/out/
+
+# IDE
+**/.idea/
+**/*.iml
+**/.vscode/
+**/.project
+**/.classpath
+**/.settings/
+
+# Logs
+**/*.log
+**/logs/
+
+# Database
+**/*.db
+**/*.sqlite
+
+# Docker
+**/.docker/
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# Temporary files
+**/tmp/
+**/*.tmp
+**/*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Application specific
+**/application-local.properties
+**/application-local.yml
